@@ -1,21 +1,28 @@
 This list is a brief description of what all these rtd effects do.
+Despite using the word "brief" it also explains how some of the mechanics work.
 
 *Bleeder*
 
 Name: rtd2_bleeder.sp
 Type: Positive
+Style: Timer
 Restrictions: None
 
 Effects:
-All damage you take is converted into bleeding (Exceptions are after burn and bleed damage).
+All damage you take is modified and then converted into bleeding (Exceptions are after burn and bleed damage)(based on a setting).
+
+Mechanics:
 Since bleeding does 9 damage per second getting hit by 90 damage will make you bleed for 10 seconds.
 The bleeding isn't added, it's stacked meaning you can have multiple layers of bleeding from being hurt several times.
+
+Scenarios:
 This means you can shrug off a backstab by simply retrieving a health pack to cure the bleed.
 
 *Bloody*
 
 Name: rtd2_bloody.sp
 Type: Positive
+Style: Timer
 Restrictions: None
 
 Effects:
@@ -25,6 +32,7 @@ Functionally the same as Bleeder but instead it applies to damage you inflict.
 
 Name: rtd2_bloodharvest.sp
 Type: Positive
+Style: Timer
 Restrictions: Medics that have a tf_weapon_medigun equipped
 
 Effects:
@@ -32,5 +40,284 @@ You're restricted to your Medi Gun.
 You can now target enemy players.
 When targeting enemy players you inflict damage to them instead of healing.
 Damage dealt with the Medi Gun is given to the roller as healing (percentage based on various settings).
-When targeting enemies you can still build up Ubercharge (The game does this by default, left it as is intentionally).
 When Ubercharging enemies the life steal and damage rate changes (based on various settings).
+
+Mechanics:
+When targeting enemies you can still build up Ubercharge (The game does this by default, left it as is intentionally).
+
+*Bombing Run*
+
+Name: rtd2_bombingrun.sp
+Type: Negative
+Style: Timer
+Restrictions: None
+
+Effects:
+Your body spits out bombs in random directions at regular intervals (based on various settings).
+The bombs can sometimes be random crits (based on various settings).
+
+Mechanics:
+You have a 0.75x damage multiplier against your own bombs.
+The bombs won't explode and will simply disappear if you're at literal point blank with the enemy.
+
+*Bouncy*
+
+Name: rtd2_bouncy.sp
+Type: Negative
+Style: Timer
+Restrictions: None
+
+Effects:
+When hitting a surface with sufficient speed you'll rebound off of it with similar momentum (based on a setting).
+
+*Dispenserized*
+
+Name: rtd2_dispensertime.sp
+Type: Positive
+Style: Timer
+Restrictions: None
+
+Effects:
+You turn into a dispenser with a certain level and amount of health (based on various settings).
+If the dispenser dies before the roll ends you'll die.
+Likewise if you receive healing the dispenser will get healed.
+
+Mechanics:
+Your player is unable to attacks, is scaled down, set invisible and disguised during the roll.
+Your player will constantly teleport to just above the dispenser.
+Should the dispenser disappear instead of dying your roll will end but you won't die.
+
+*Sentreized*
+
+Name: rtd2_sentrytime.sp
+Type: Positive
+Style: Timer
+Restrictions: None
+
+Effects:
+You turn into a sentry with a certain level and amount of health (based on various settings).
+If the sentry dies before the roll ends you'll die.
+Likewise if you receive healing the sentry will get healed.
+
+Mechanics:
+Your player is unable to attacks, is scaled down, set invisible and disguised during the roll.
+Your player will constantly teleport to just above the sentry.
+Should the sentry disappear instead of dying your roll will end but you won't die.
+
+*Duck Walk*
+
+Name: rtd2_duckwalk.sp
+Type: Negative
+Style: Timer
+Restrictions: None
+
+Effects:
+You are forced to crouch.
+While moving you emit duck noises.
+
+*Emergency Exit*
+
+Name: rtd2_eexit.sp
+Type: Positive
+Style: Single Use
+Restrictions: None
+
+Effects:
+You are launched upward (based on a setting).
+You gain the parachute condition.
+
+Mechanics:
+Functionally a Positive variation of the "Fireworks" roll.
+
+*Hedgehog Mode*
+
+Name: rtd2_hedgehog.sp
+Type: Positive
+Style: Timer
+Restrictions: None
+
+Effects:
+You become restricted to melee, gain increased speed and jump height.
+You're given a blue tint.
+Whenever you get hurt you drop cash from MvM.
+When you die you drop even more cash.
+
+
+*Hellfire*
+
+Name: rtd2_hellfire.sp
+Type: Negative
+Style: Timer
+Restrictions: None
+
+Effects:
+You become ignited by spectral flames for the whole duration.
+The burn inflicts damage at regular intervals (based on various settings).
+
+Mechanics:
+This unique after burn overrides any other after burn effects.
+This unique after burn can only be put out with time.
+Weapons that crit/mini-crit against burning player's work against hellfire rollers.
+
+*Kartify*
+
+Name: rtd2_kart.sp
+Type: Positive
+Style: Timer
+Restrictions: None
+
+Effects:
+You get put into a TF2 Kart for the duration.
+
+*Lonely*
+
+Name: rtd2_lonely.sp
+Type: Negative
+Style: Timer
+Restrictions: None
+
+Effects:
+You harm all other players friend or foe at regular intervals (based on various settings).
+The longer players linger in your range of influence the more damage it will deal to them (based on a setting).
+Players harmed by this gain a short speed boost.
+
+*Shackled*
+
+Name: rtd2_shackled.sp
+Type: Negative
+Style: Timer
+Restrictions: None
+
+Effects:
+You become shackled to the nearest player friend or foe in line of sight.
+When shackled, if both players get too far from each other they'll get pulled back.
+If the effect is still active and the shackle isn't active it will seek out another player.
+
+Mechanics:
+The amount of influence they have on pulling the other player is based on a setting.
+Each class has their own "weight bonus" which makes them more difficult or easier to pull (Heavy is the hardest to pull, Scout is the easiest).
+The shackle has a "stress" system, every time it pulls it gains stress (The stronger the pull the more stress it gains).
+Should the shackle hit its stress limit it will break the shackle.
+The shackle loses stress rapidly when not pulling.
+
+*Shoulder Gun*
+
+Name: rtd2_shouldergun.sp
+Type: Positive
+Style: Timer
+Restrictions: None
+
+Effects:
+You gain a shoulder mounted mini-sentry that tracks and auto fires its targets (based on various settings).
+When the roll ends the shoulder gun dismounts into a normal disposable sentry (based on various settings).
+
+Mechanics:
+The shoulder gun before dismounting is a prop with no collision and not an actual obj_sentrygun.
+Despite the fact that bullet tracers comes from the sentry, the actual shots come from the roller's eyes (basically how hit-scan weapons in TF2 work).
+
+*Slippery*
+
+Name: rtd2_slippery.sp
+Type: Negative
+Style: Timer
+Restrictions: None
+
+Effects:
+You gain significantly reduced friction.
+
+Mechanics:
+It reuses the loose footing addcond that the thermal thruster stomp uses.
+This addcond actually allows the player to reach the 520.0/hus speed limit regardless of their movement speed.
+This addcond occasionally prevents the player from jumping (Not sure if it's actually 100% of the time).
+
+*Sticky Mouse*
+
+Name: rtd2_stickymouse.sp
+Type: Negative
+Style: Timer
+Restrictions: None
+
+Effects:
+You are forced to use +attack1 for the whole duration.
+
+Mechanics:
+Due to client side prediction the player won't hear their gun firing but everyone else will.
+
+*Stronger Recoil*
+
+Name: rtd2_strongerrecoil.sp
+Type: Negative
+Style: Timer
+Restrictions: None
+
+Effects:
+Your guns have strong recoil like the rtd effect "strong recoil".
+Your guns also push you backwards, the force depends on the gun (based on various settings).
+
+Mechanics:
+There's a diminishing returns effect when repeatedly using the push back in mid air.
+Due to the way certain weapons behave this doesn't effect the Dragon's Fury and Short Circuit (and possibly more).
+
+*Swapped Class*
+
+Name: rtd2_swappedclass.sp
+Type: Positive
+Style: Timer
+Restrictions: None
+
+Effects:
+Your class is swapped out for the duration and then returned to the original when it ends.
+Reaction dialogue is given when being swapped and returned to normal.
+
+Mechanics:
+When switching back from an engineer certain buildings may be destroyed (based on a setting).
+
+
+*Switcheroo*
+
+Name: rtd2_switcheroo.sp
+Type: Positive
+Style: Single Use
+Restrictions: None
+
+Effects:
+Your class and current position is swapped with a random team member.
+If you're the only one alive your class is randomly swapped instead.
+
+*Team Healing*
+
+Name: rtd2_teamheal.sp
+Type: Positive
+Style: Timer
+Restrictions: Medics
+
+Effects:
+The healing you give out is evenly divided among your entire team including yourself.
+
+Mechanics:
+This effect is known to apply to health regen, Medi Gun healing and Crusader's Crossbow healing.
+The Medi Gun's healing is not shared if you're overhealing your patient.
+
+*Unplugged Mouse*
+
+Name: rtd2_unpluggedmouse.sp
+Type: Negative
+Style: Timer
+Restrictions: None
+
+Effects:
+The cannot move your screen, you cannot use +attack1, +attack2 and/or +attack3.
+
+*Windy*
+
+Name: rtd2_windy.sp
+Type: Negative
+Style: Timer
+Restrictions: None
+
+Effects:
+A constant force is applied to you for the duration.
+
+Mechanics:
+Each class has push force multiplier from this effect (based on various settings).
+The push force and direction is random and is decided upon gaining the effect (based on various settings).
