@@ -142,7 +142,6 @@ You're given a blue tint.
 Whenever you get hurt you drop cash from MvM.
 When you die you drop even more cash.
 
-
 *Hellfire*
 
 Name: rtd2_hellfire.sp
@@ -157,7 +156,7 @@ The burn inflicts damage at regular intervals (based on various settings).
 Mechanics:
 This unique after burn overrides any other after burn effects.
 This unique after burn can only be put out with time.
-Weapons that crit/mini-crit against burning player's work against hellfire rollers.
+Weapons that crit/mini-crit against burning players work against hellfire rollers.
 
 *Kartify*
 
@@ -256,7 +255,7 @@ Your guns also push you backwards, the force depends on the gun (based on variou
 
 Mechanics:
 There's a diminishing returns effect when repeatedly using the push back in mid air.
-Due to the way certain weapons behave this doesn't effect the Dragon's Fury and Short Circuit (and possibly more).
+Due to the way certain weapons behave this doesn't affect the Dragon's Fury and Short Circuit (and possibly more).
 
 *Swapped Class*
 
@@ -271,7 +270,6 @@ Reaction dialogue is given when being swapped and returned to normal.
 
 Mechanics:
 When switching back from an engineer certain buildings may be destroyed (based on a setting).
-
 
 *Switcheroo*
 
