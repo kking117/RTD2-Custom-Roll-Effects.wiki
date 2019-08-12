@@ -54,7 +54,7 @@ Restrictions: None
 
 Effects:
 Your body spits out bombs in random directions at regular intervals (based on various settings).
-The bombs can sometimes be random crits (based on various settings).
+The bombs can sometimes be random crits (based on a setting).
 
 Mechanics:
 You have a 0.75x damage multiplier against your own bombs.
