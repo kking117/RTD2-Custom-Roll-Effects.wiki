@@ -225,8 +225,8 @@ Effects:
 You gain significantly reduced friction.
 
 Mechanics:
-It reuses the loose footing addcond that the thermal thruster stomp uses.
-This addcond actually allows the player to reach the 520.0/hus speed limit regardless of their movement speed.
+It reuses the loose footing addcond that the thermal thruster's stomp uses.
+This addcond actually allows the player to reach the 520.0/HUs speed limit regardless of their movement speed.
 This addcond occasionally prevents the player from jumping (Not sure if it's actually 100% of the time).
 
 *Sticky Mouse*
@@ -266,10 +266,10 @@ Restrictions: None
 
 Effects:
 Your class is swapped out for the duration and then returned to the original when it ends.
-Reaction dialogue is given when being swapped and returned to normal.
+Reaction voice lines are given when being swapped and returned to normal.
 
 Mechanics:
-When switching back from an engineer certain buildings may be destroyed (based on a setting).
+When switching back from an Engineer certain buildings may be destroyed (based on a setting).
 
 *Switcheroo*
 
