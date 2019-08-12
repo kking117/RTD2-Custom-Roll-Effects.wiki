@@ -304,7 +304,7 @@ Style: Timer
 Restrictions: None
 
 Effects:
-The cannot move your screen, you cannot use +attack1, +attack2 and/or +attack3.
+You cannot move your screen, you cannot use +attack1, +attack2 and/or +attack3.
 
 *Windy*
 
