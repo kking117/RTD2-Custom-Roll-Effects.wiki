@@ -1,4 +1,4 @@
-All these custom roll effects are at certain levels of stability, this page exists to inform you of which is safe to use.
+All these custom roll effects are at certain levels of stability, this page exists to inform you of which is safe to use, and also any bugs worth mentioning.
 
 *Bleeder*
 
@@ -33,7 +33,7 @@ AS stated on the Effects Description page, the bombs will do nothing at point bl
 Name: rtd2_bouncy.sp
 
 Stability:
-In the case that the player manages to build up enough speed, they will fail to rebound, this is could be fixed but I'd rather not check every gameframe.
+In the case that the player manages to build up enough speed, they will fail to rebound, this is could be fixed, but I'd rather not check every gameframe.
 
 *Dispenserized*
 
@@ -42,12 +42,16 @@ Name: rtd2_dispensertime.sp
 Stability:
 Somewhat broken, the player will, under certain circumstances that I've yet to diagnose, fail to uncloak when the roll ends.
 
+I recommend not using this if your server uses the goomba stomp plugin.
+
 *Sentrizied*
 
 Name: rtd2_sentrytime.sp
 
 Stability:
 Somewhat broken, the player will, under certain circumstances that I've yet to diagnose, fail to uncloak when the roll ends.
+
+I recommend not using this if your server uses the goomba stomp plugin.
 
 *Duck Walk*
 
@@ -153,8 +157,7 @@ Should work perfectly fine.
 Name: rtd2_unpluggedmouse.sp
 
 Stability:
-Should work perfectly fine.
-
+Should work perfectly fine.## # 
 
 *Windy*
 
