@@ -1,0 +1,1 @@
+All these custom roll effects are at certain levels of stability, this page exists to inform you of which is safe to use.
