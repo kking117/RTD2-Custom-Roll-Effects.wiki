@@ -40,25 +40,21 @@ In the case that the player manages to build up enough speed, they will fail to 
 Name: rtd2_dispensertime.sp
 
 Stability:
-Somewhat broken. The player will under certain circumstances that I've yet to diagnose, fail to uncloak when the roll ends.
-
-I'd definitely recommend not using this if your server uses the goomba stomp plugin.
+Recommended to not be used if your server uses the goomba stomp plugin.
 
 *Sentrizied*
 
 Name: rtd2_sentrytime.sp
 
 Stability:
-Somewhat broken. The player will under certain circumstances that I've yet to diagnose, fail to uncloak when the roll ends.
-
-I'd definitely recommend not using this if your server uses the goomba stomp plugin.
+Recommended to not be used if your server uses the goomba stomp plugin.
 
 *Duck Walk*
 
 Name: rtd2_duckwalk.sp
 
 Stability:
-Should work perfectly fine.
+Should work perfectly fine. On the client's side they will not be ducked, but will still behave as so.
 
 *Emergency Exit*
 
@@ -108,7 +104,7 @@ Forcing this roll onto a bunch of players in the same frame will cause weird shi
 Name: rtd2_shouldergun.sp
 
 Stability:
-This effect is very intensive compared to any other roll types, it's not recommended to force this roll onto an entire 32 player server.
+This effect is very intensive compared to any other roll types, it's not recommended to force this roll onto an entire server.
 
 *Slippery*
 
